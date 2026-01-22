@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fighters Hub - Fights</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="fightersLogo.ico">
+    <style>
+        .fights-mainSection {
+            margin: 50px auto;
+            width: 90%;
+            max-width: 1200px;
+            display: grid;
+            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            animation: fadeOut 2s ease-in-out;
+        }
+        @keyframes fadeOut {
+            from { opacity: 0; transform: translateY(+20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 768px){
+            .fights-mainSection {
+                grid-template-columns: repeat(1, 1fr);
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fighters.html">Fighters</a></li>
+            <li><a href="fights.html">Fights</a></li>
+            <li><a href="news.html">News</a></li>
+        </ul>
+    </nav>
+
+    <h1 class="myH1">Upcoming Events</h1>
+
+    <main class="fights-mainSection" id="fights-container">
+        <h2 style="text-align: center; width: 100%;">Loading Schedule...</h2>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Fighters Hub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

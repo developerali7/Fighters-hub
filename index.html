@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fighters Hub - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="fightersLogo.ico">
+    <style>
+        @media (max-width: 768px) {
+            .mainSection {
+                grid-template-columns: repeat(3, 1fr);
+                width: 95%;
+                margin: 80px 0;
+            }
+            .fighter-card {
+                padding: 10px;
+            }
+            .fighter-card img {
+                height: 120px;
+            }
+            .fighter-card span {
+                font-size: 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fighters.html">Fighters</a></li>
+            <li><a href="fights.html">Fights</a></li>
+            <li><a href="news.html">News</a></li>
+        </ul>
+    </nav>
+
+    <div class="heroSection">
+        <h1>Legends of the Ring</h1>
+    </div>
+
+    <main class="mainSection" id="home-fighters">
+        <a href="fighterDetail.html?id=ali" id="link1">
+            <div class="fighter-card">
+                <img id="img1" src="/fighter_pics/Ali.jpg">
+                <span id="name1">Muhammad Ali</span>
+            </div>
+        </a>
+        <a href="fighterDetail.html?id=tyson" id="link2">
+            <div class="fighter-card">
+                <img id="img2" src="/fighter_pics/mike-tyson.jpg">
+                <span id="name2">Mike Tyson</span>
+            </div>
+        </a>
+        <a href="fighterDetail.html?id=khabib" id="link3">
+            <div class="fighter-card">
+                <img id="img3" src="/fighter_pics/Khabib.jpg">
+                <span id="name3">Khabib Nurmagomedov</span>
+            </div>
+        </a>
+    </main>
+    
+    <footer class="footer">
+        <p>&copy; 2026 Fighters Hub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fighters Hub - Fighters</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="fightersLogo.ico">
+    <style>
+        @media (max-width: 768px) {
+            .mainSection {
+                grid-template-columns: repeat(2, 1fr);
+                width: 95%;
+                margin-top: 100px;
+            }
+            .fighter-card {
+                padding: 10px;
+            }
+            .fighter-card img {
+                height: 150px;
+            }
+            .fighter-card span {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fighters.html">Fighters</a></li>
+            <li><a href="fights.html">Fights</a></li>
+            <li><a href="news.html">News</a></li>
+        </ul>
+    </nav>
+
+    <main class="mainSection" id="fighters-mainSection"></main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Fighters Hub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

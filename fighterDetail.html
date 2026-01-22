@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fighters Hub - Fighter Detail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="fightersLogo.ico">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="menu-toggle" id="mobilemenu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fighters.html">Fighters</a></li>
+            <li><a href="fights.html">Fights</a></li>
+            <li><a href="news.html">News</a></li>
+        </ul>
+    </nav>
+
+    <div class="detailContainer">
+        <div class="detail-image">
+            <img id="fighter-img" src="" alt="Fighter Image">
+        </div>
+        <div class="detail-info">
+            <h1 id="fighter-name">Loading...</h1>
+            <h3 id="fighter-nickname">Nickname</h3>
+
+            <div class="stats-box">
+                <div class="stat-item">
+                    <span class="label">Record:</span>
+                    <span class="value" id="fighter-record">0-0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Career:</span>
+                    <span class="value" id="fighter-career">0-0</span>
+                </div>
+            </div>
+
+            <p id="fighter-desc">Loading fighter details...</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Fighters Hub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
